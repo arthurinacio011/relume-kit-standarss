@@ -1,0 +1,51 @@
+main {
+    width: 100vw;
+    height: 100vh;
+    gap: 80px;
+    padding: 112px 64px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+aside{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    gap: 32px;
+}
+
+.aside-content{
+    display: flex;
+    flex-direction: column;
+
+    gap: 24px;
+}
+
+.aside-actions{
+    display: flex;
+    gap: 16px;
+}
+
+button{
+    padding: 12px 24px;
+    border: 1px solid rgb(0, 0, 0);
+}
+
+.btn-primary{
+    background-color: black;
+    color: white;
+}
+
+h1{
+ font-size: 56px;
+ font-weight: 18px;
+font-weight: 700px;
+}
+
+p{
+    font-size: 18px;
+    font-weight: 400;
+}
